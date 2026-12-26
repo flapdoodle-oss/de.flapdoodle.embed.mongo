@@ -67,6 +67,8 @@ To enable logging you must choose some matching adapter for [slf4j.org](https://
 
 #### Unreleased
 
+- mongodb 9.0, latest mongod versions (8.3.18, 8.2.12, 8.0.40, 7.0.50)
+
 #### 5.0.0
 
 - upgrade to flapdoodle commons
